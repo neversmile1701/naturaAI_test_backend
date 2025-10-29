@@ -4,7 +4,7 @@
 	"private": true,
 	"scripts": {
 		"deploy": "wrangler deploy",
-		"dev": "wrangler dev",
+		"dev": "wrangler dev --host 0.0.0.0",
 		"start": "wrangler dev",
 		"test": "vitest",
 		"cf-typegen": "wrangler types"
@@ -13,6 +13,14 @@
 		"@cloudflare/vitest-pool-workers": "^0.8.19",
 		"typescript": "^5.5.2",
 		"vitest": "~3.2.0",
-		"wrangler": "^4.45.0"
+		"wrangler": "^4.45.1"
+	},
+	"dependencies": {
+		"@langchain/core": "^1.0.2",
+		"@langchain/langgraph": "^1.0.1",
+		"@langchain/openai": "^1.0.0",
+		"@modelcontextprotocol/sdk": "^1.20.2",
+		"@supabase/supabase-js": "^2.76.1",
+		"langchain": "^1.0.2"
 	}
 }
